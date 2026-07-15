@@ -57,6 +57,32 @@ public static class SeedData
                     Genre = "Western",
                     Price = 3.99M,
                     Rating = "NR"
+                },
+                new Movie
+                {
+                    Title = "Black Panther",
+                    ReleaseDate = DateTime.Parse("2018-2-16"),
+                    Genre = "Action",
+                    Price = 12.99M,
+                    Rating = "PG-13"
+                },
+
+                new Movie
+                {
+                    Title = "The Chosen",
+                    ReleaseDate = DateTime.Parse("2019-4-21"),
+                    Genre = "Drama",
+                    Price = 10.99M,
+                    Rating = "PG"
+                },
+
+                new Movie
+                {
+                    Title = "Spider-Man: No Way Home",
+                    ReleaseDate = DateTime.Parse("2021-12-17"),
+                    Genre = "Action",
+                    Price = 15.99M,
+                    Rating = "PG-13"
                 }
             );
             context.SaveChanges();

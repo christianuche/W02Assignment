@@ -5,7 +5,7 @@
     ViewData["Title"] = "Index";
 }
 
-<h1>Index</h1>
+<h1>Christian's Favorite Movies</h1>
 
 <p>
     <a asp-page="Create">Create New</a>
@@ -19,6 +19,10 @@
         <label>
             Title:
             <input type="text" asp-for="SearchString" />
+        </label>
+        <label>
+            Year:
+            <input type="number" asp-for="SearchYear" />
         </label>
 
         <input type="submit" value="Filter" />
